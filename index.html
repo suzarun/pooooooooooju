@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords"
+        content="Pooja, puzu, Pooju, puju, love, princess, goddess, pukuu, moon, my moon, cloud, beautiful, rose">
+    <meta name="description" content="I’d give you a rose, but none are as beautiful as you.">
+    <meta property="og:image" content="./assets/blue-rose.jpg" />
+    <link rel="icon" href="./heart-icons/red-heart-32.png" type="image/png">
+    <title>Blue Rose | Pooju</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css?family=Indie+Flower" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+    <audio src="./assets/mitski-mine.m4a"></audio>
+    <div class="container">
+        <div class="glass">
+            <div class="shine"></div>
+        </div>
+        <div class="thorns">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+        <div class="leaves">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+        <div class="petals">
+            <div></div>
+            <div id="fallen-leaf"></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+    <div id="heart-message-box">
+        <p id="heart-message-text"></p>
+    </div>
+
+    <script>
+
+        const leaf = document.getElementById("fallen-leaf");
+        const msgBox = document.getElementById("heart-message-box");
+        const msgText = document.getElementById("heart-message-text");
+        const audio = document.querySelector("audio");
+
+        const roseQuotes = [
+            "Like a rose, love blooms quietly but beautifully.",
+            "Every petal whispers your name.",
+            "My heart opens for you like a rose in sunlight.",
+            "Your love is the fragrance my soul breathes.",
+            "Even in darkness, the rose remembers how to bloom.",
+            "I’d give you a rose, but none are as beautiful as you.",
+            "Where love grows, roses follow.",
+            "You are the poetry hidden between rose petals.",
+            "A heart in bloom is a rose that never fades.",
+            "The softest love grows from the deepest roots."
+        ];
+
+        function showRandomQuote() {
+            const random = Math.floor(Math.random() * roseQuotes.length);
+            msgText.textContent = roseQuotes[random];
+        }
+
+
+        leaf.addEventListener("click", (e) => {
+            e.stopPropagation();
+            leaf.classList.add("heart-open");
+            msgBox.classList.add("open");
+            showRandomQuote();
+            audio.play();
+        });
+
+        document.addEventListener("click", (e) => {
+            if (!leaf.contains(e.target)) {
+                leaf.classList.remove("heart-open");
+                msgBox.classList.remove("open");
+                audio.pause();
+            }
+        });
+    </script>
+
+
+
+</body>
+
+</html>
