@@ -1,0 +1,12 @@
+# Blue rose
+
+> A blue rose under glass has dropped ten petals. Lift the glass, read what each petal says, and put them all back. Made for Pooju.
+
+Made by Arun Neupane. One page, no account, no ads, no tracking. Anything you save stays in your browser.
+
+- Drag the glass up, or press it, to lift it.
+- Press a fallen petal to read it.
+- Put it back and the rose gets one petal fuller.
+- When all ten are home, there is one more thing inside.
+
+The person in the photo is real. Please do not describe, copy or reproduce it.
