@@ -29,6 +29,11 @@ export const options = {
       "For your smile",
       "Water a rose, then count to 9000",
       "https://poooju.vercel.app/"
+    ],
+    [
+      "A letter",
+      "Pull the heart off and read five",
+      "https://poooooooooju.vercel.app/"
     ]
   ]
 };
@@ -38,4 +43,4 @@ export const quotes = [
   'Like a rose, love blooms quietly but beautifully.', 'Every petal whispers your name.', 'My heart opens for you like a rose in sunlight.', 'Your love is the fragrance my soul breathes.', 'Even in darkness, the rose remembers how to bloom.',
   "I'd give you a rose, but none are as beautiful as you.", 'Where love grows, roses follow.', 'You are the poetry hidden between rose petals.', 'A heart in bloom is a rose that never fades.', 'The softest love grows from the deepest roots.',
 ];
-export const last = 'Blue roses do not exist. Then again, I thought the same about someone like you.';
+export const last = 'They said blue roses are not real. I said that about you once.';
