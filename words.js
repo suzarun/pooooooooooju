@@ -54,6 +54,11 @@ export const options = {
       "Still",
       "One star for every day since",
       "https://suzarun.github.io/days/"
+    ],
+    [
+      "Sayapatri",
+      "A marigold with a hundred petals",
+      "https://poojun.vercel.app/"
     ]
   ]
 };
